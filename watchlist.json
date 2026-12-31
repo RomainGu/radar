@@ -220,6 +220,14 @@
       "alert": "both",
       "timeframe": "1d",
       "sensitivity": "reactif"
+    },
+    {
+      "symbol": "APEA.PA",
+      "name": "iShares MSCI All Country World Swap PEA UCITS ETF",
+      "type": "etf",
+      "alert": "buy",
+      "timeframe": "1d",
+      "sensitivity": "normal"
     }
   ]
 }
